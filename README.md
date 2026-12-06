@@ -10,4 +10,5 @@ Stuff I use: TypeScript, React 19, Next.js, Tailwind, Framer Motion, Figma
 
 Find me here:
 
+
 [arihantcodes.com](https://arihantcodes.com) · [LinkedIn](https://linkedin.com/in/arihantcodes) · [X](https://x.com/arihantcodes)
